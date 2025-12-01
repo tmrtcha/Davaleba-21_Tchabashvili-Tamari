@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Title</title>
+    <script src="src/js/app.js" defer></script>
+    <link rel="stylesheet" href="src/css/style.css" />
+  </head>
+  <body>
+    <section class="container">
+      <form action="#" id="user-regisrtation-form" novalidate>
+        <div class="form-group">
+          <label for="personal-id">Personal ID</label>
+          <input
+            type="number"
+            id="personal-id"
+            name="personal-id"
+            placeholder="enter your personal id"
+            required
+            length="11"
+          />
+          <span class="message"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input
+            type="text"
+            id="useremail"
+            name="useremail"
+            placeholder="enter your email"
+          />
+          <span class="message"></span>
+        </div>
+        <div class="form-group">
+          <label for="userpassword">Password:</label>
+          <input
+            type="text"
+            id="userpassword"
+            name="userpassword"
+            placeholder="enter your password"
+          />
+          <span class="message"></span>
+        </div>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <div class="modal" id="popup-modal">
+      <div class="modal-content">
+        <span class="close-button" id="close-modal-btn">&times;</span>
+        <h2>Form Submitted Successfully!</h2>
+        <p>Your form has been submitted.</p>
+      </div>
+    </div>
+
+    <dialog id="dialog-popup" class="modal-content">
+      <span class="close-button" id="close-dialog-btn">&times;</span>
+
+      <h2>Form Submitted Successfully!</h2>
+      <p>Your form has been submitted.</p>
+    </dialog>
+  </body>
+</html>
